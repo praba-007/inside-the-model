@@ -1,0 +1,6 @@
+{
+  "name": "Inside The Model",
+  "description": "An interactive, deterministic visualization of LLM transformer mechanics, tokenization, embeddings, scaled dot-product attention, next-token prediction, and training dynamics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
